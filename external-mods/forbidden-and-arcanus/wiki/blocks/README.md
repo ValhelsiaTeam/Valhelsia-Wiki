@@ -4,6 +4,10 @@
 [hephaestus-forge](hephaestus-forge/)
 {% endcontent-ref %}
 
+{% content-ref url="clibano.md" %}
+[clibano.md](clibano.md)
+{% endcontent-ref %}
+
 ### <img src="../../../../.gitbook/assets/Runic Tenebris Core.png" alt="" data-size="line"> **Runic Tenebris Core**
 
 To create it, you have to right click a Runic Tenebris Frame with a Dark Nether Star.

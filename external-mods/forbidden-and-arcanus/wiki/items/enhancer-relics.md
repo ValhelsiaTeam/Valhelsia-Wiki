@@ -6,7 +6,7 @@ description: >-
 
 # Enhancer Relics
 
-There are seven built-in **Enhancer Relics** in Forbidden & Arcanus. When placed in the enhancer slots of a [Hephaestus Forge](../blocks/hephaestus-forge/) or Clibano, they either unlock specific rituals/recipes or modify essence costs and burn durations.
+There are seven built-in **Enhancer Relics** in Forbidden & Arcanus. When placed in the enhancer slots of a [Hephaestus Forge](../blocks/hephaestus-forge/) or [Clibano](../blocks/clibano.md), they either unlock specific rituals/recipes or modify essence costs and burn durations.
 
 * Enhancer Relics are **unstackable**, and **duplicate enhancers cannot be installed** in the same block at the same time.
 * All built-in enhancers are reusable indefinitely except for the **Soul Crimson Stone**, which reverts into a regular **Crimson Stone** after one ritual.

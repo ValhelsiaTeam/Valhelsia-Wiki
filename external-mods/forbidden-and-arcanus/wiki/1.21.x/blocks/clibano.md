@@ -4,6 +4,10 @@ description: Learn how to construct and use the Clibano multiblock.
 
 # Clibano
 
+{% hint style="info" %}
+This page covers the Clibano in **Minecraft 1.21.x**. For the reworked 26.4.1+ Clibano, see the [latest Clibano guide](../../blocks/clibano.md).
+{% endhint %}
+
 The clibano is a powerful upgrade to the Blast Furnace that allows faster smelting as well as creating new alloys.&#x20;
 
 ## <mark style="color:purple;">Setup</mark>
