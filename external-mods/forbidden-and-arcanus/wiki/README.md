@@ -28,6 +28,10 @@ Playing on **Minecraft 1.21.x**? Archived documentation for older mechanics and 
 [Essence Cauldron](blocks/essence-cauldron.md)
 {% endcontent-ref %}
 
+{% content-ref url="blocks/quantum-injector.md" %}
+[Quantum Injector](blocks/quantum-injector.md)
+{% endcontent-ref %}
+
 {% content-ref url="blocks/README.md" %}
 [Blocks](blocks/README.md)
 {% endcontent-ref %}

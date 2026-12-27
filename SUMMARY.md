@@ -56,6 +56,7 @@
       * [Hephaestus Forge](external-mods/forbidden-and-arcanus/wiki/blocks/hephaestus-forge/README.md)
       * [Clibano](external-mods/forbidden-and-arcanus/wiki/blocks/clibano.md)
       * [Essence Cauldron](external-mods/forbidden-and-arcanus/wiki/blocks/essence-cauldron.md)
+      * [Quantum Injector](external-mods/forbidden-and-arcanus/wiki/blocks/quantum-injector.md)
     * [Items](external-mods/forbidden-and-arcanus/wiki/items/README.md)
       * [Enhancer Relics](external-mods/forbidden-and-arcanus/wiki/items/enhancer-relics.md)
       * [Item Modifiers](external-mods/forbidden-and-arcanus/wiki/item-modifiers.md)

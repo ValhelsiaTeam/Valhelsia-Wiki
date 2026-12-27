@@ -34,7 +34,7 @@ Right-click a placed **Utrem Jar** with any essence-providing item to store up t
 
 ### Automated Transfer (Quantum Injector)
 
-A **Quantum Injector** placed within **4 blocks** of a [Hephaestus Forge](blocks/hephaestus-forge/README.md) (right-click to toggle it on) automatically pulls **5 essence every 5 ticks (20 essence/second)** from any filled **Essence Utrem Jars** within **8 blocks** into the Forge whenever a matching essence bar is not full.
+A **[Quantum Injector](blocks/quantum-injector.md)** placed within **4 blocks** of a [Hephaestus Forge](blocks/hephaestus-forge/README.md) automatically pulls **5 essence every 5 ticks (20 essence/second)** from any filled **Essence Utrem Jars** within **8 blocks** into the Forge whenever a matching essence bar is not full.
 
 ## <mark style="color:purple;">Aureal</mark>
 
