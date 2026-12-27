@@ -34,3 +34,7 @@ This is not a general tutorial on datapacks. If you're unfamiliar with the conce
 {% content-ref url="item-modifiers.md" %}
 [item-modifiers.md](item-modifiers.md)
 {% endcontent-ref %}
+
+{% content-ref url="clibano-molten-materials.md" %}
+[clibano-molten-materials.md](clibano-molten-materials.md)
+{% endcontent-ref %}

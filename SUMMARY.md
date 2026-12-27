@@ -77,3 +77,4 @@
       * [Magic Circles](external-mods/forbidden-and-arcanus/wiki/datapack-guide/magic-circles.md)
       * [Enhancers](external-mods/forbidden-and-arcanus/wiki/datapack-guide/enhancers.md)
       * [Item Modifiers](external-mods/forbidden-and-arcanus/wiki/datapack-guide/item-modifiers.md)
+      * [Clibano Molten Materials](external-mods/forbidden-and-arcanus/wiki/datapack-guide/clibano-molten-materials.md)
