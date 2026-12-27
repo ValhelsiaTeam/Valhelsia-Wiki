@@ -51,7 +51,7 @@ Looking directly at the Hephaestus Forge in-world also shows a floating overlay 
 <figure><img src="../../../../../.gitbook/assets/hephaestus_forge_label.jpg" alt="Hephaestus Forge floating essence label"><figcaption><p>Looking at the Hephaestus Forge displays its current stored essences in-world.</p></figcaption></figure>
 
 {% hint style="info" %}
-See [Essence Providers](essence-providers.md) for every way to collect and store the four essences, and [Enhancer Relics](../../items/enhancer-relics.md) for all enhancer effects.
+See [Essences](../../essences.md) for every way to collect, store, and automate the four essences, and [Enhancer Relics](../../items/enhancer-relics.md) for all enhancer effects.
 {% endhint %}
 
 ## <mark style="color:purple;">Pedestals</mark>

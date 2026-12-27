@@ -12,12 +12,12 @@ Playing on **Minecraft 1.21.x**? Archived documentation for older mechanics and 
 
 ## Core Mechanics & Blocks
 
-{% content-ref url="blocks/hephaestus-forge/README.md" %}
-[Hephaestus Forge](blocks/hephaestus-forge/README.md)
+{% content-ref url="essences.md" %}
+[Essences](essences.md)
 {% endcontent-ref %}
 
-{% content-ref url="blocks/hephaestus-forge/essence-providers.md" %}
-[Essence Providers](blocks/hephaestus-forge/essence-providers.md)
+{% content-ref url="blocks/hephaestus-forge/README.md" %}
+[Hephaestus Forge](blocks/hephaestus-forge/README.md)
 {% endcontent-ref %}
 
 {% content-ref url="blocks/clibano.md" %}

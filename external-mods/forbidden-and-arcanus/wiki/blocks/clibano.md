@@ -51,7 +51,7 @@ Unlike a vanilla furnace, the Clibano separates **melting** from **casting**:
 
 ## <mark style="color:purple;">Ectoplasm & Fire Types</mark>
 
-The Clibano has an internal **Ectoplasm** tank (capacity **250**). Insert Ectoplasm-providing items into the Ectoplasm slot (such as **Souls**, **Corrupt Souls**, **Enchanted Souls**, **Ectoplasm Bottles**, or an **Essence Utrem Jar** filled with Ectoplasm) to superheat the furnace:
+The Clibano has an internal **[Ectoplasm](../essences.md#ectoplasm)** tank (capacity **250**). Insert Ectoplasm-providing items into the Ectoplasm slot (such as **Souls**, **Corrupt Souls**, **Enchanted Souls**, **Ectoplasm Bottles**, or an **Essence Utrem Jar** filled with Ectoplasm) to superheat the furnace:
 
 | Fire Type     | Melting Speed | How to Activate                                                                                                               |
 | ------------- | ------------- | ----------------------------------------------------------------------------------------------------------------------------- |

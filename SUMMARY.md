@@ -51,9 +51,9 @@
 
 * [Forbidden and Arcanus](external-mods/forbidden-and-arcanus/README.md)
   * [Wiki](external-mods/forbidden-and-arcanus/wiki/README.md)
+    * [Essences](external-mods/forbidden-and-arcanus/wiki/essences.md)
     * [Blocks](external-mods/forbidden-and-arcanus/wiki/blocks/README.md)
       * [Hephaestus Forge](external-mods/forbidden-and-arcanus/wiki/blocks/hephaestus-forge/README.md)
-        * [Essence Providers](external-mods/forbidden-and-arcanus/wiki/blocks/hephaestus-forge/essence-providers.md)
       * [Clibano](external-mods/forbidden-and-arcanus/wiki/blocks/clibano.md)
       * [Essence Cauldron](external-mods/forbidden-and-arcanus/wiki/blocks/essence-cauldron.md)
     * [Items](external-mods/forbidden-and-arcanus/wiki/items/README.md)

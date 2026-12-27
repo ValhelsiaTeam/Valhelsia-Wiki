@@ -5,7 +5,7 @@ description: This page shows all ways you can gain the needed essences for your 
 # Essence Providers
 
 {% hint style="info" %}
-This page covers Essence Providers in **Minecraft 1.21.x**. For 26.4.1+, see the [latest Essence Providers guide](../../../blocks/hephaestus-forge/essence-providers.md).
+This page covers Essence Providers in **Minecraft 1.21.x**. For 26.4.1+, see the [latest Essences guide](../../../essences.md).
 {% endhint %}
 
 ## <mark style="color:purple;">Aureal</mark>

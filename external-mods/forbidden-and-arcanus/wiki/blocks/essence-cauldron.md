@@ -4,7 +4,7 @@ description: Learn how to fill vanilla Cauldrons with Essence to infuse and tran
 
 # Essence Cauldron
 
-Vanilla **Cauldrons** can be filled with any of the four [Essences](hephaestus-forge/essence-providers.md) (**Aureal**, **Ectoplasm**, **Blood**, or **Experience**) to transform dropped items into magical plants and saplings.
+Vanilla **Cauldrons** can be filled with any of the four [Essences](../essences.md) (**Aureal**, **Ectoplasm**, **Blood**, or **Experience**) to transform dropped items into magical plants and saplings.
 
 <figure><img src="../../../../.gitbook/assets/essence_cauldrons.jpg" alt="Essence Cauldrons filled with Blood, Aureal, Ectoplasm, and Experience"><figcaption><p>Cauldrons filled with Blood, Aureal (showing its floating amount label), Ectoplasm, and Experience.</p></figcaption></figure>
 
