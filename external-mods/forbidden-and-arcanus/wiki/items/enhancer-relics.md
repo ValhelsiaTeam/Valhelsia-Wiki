@@ -1,73 +1,82 @@
 ---
 description: >-
-  Enhancer Relics are a special category of items that help you with rituals or
-  other mechanics.
+  Enhancer Relics are a special category of items that unlock recipes or modify
+  the behavior of the Hephaestus Forge and the Clibano.
 ---
 
 # Enhancer Relics
 
-Currently, there are seven different Enhancers implemented that can be found by exploring the world. Each one has one or multiple effects that will help you advance quicker or improve your setup.&#x20;
+There are seven built-in **Enhancer Relics** in Forbidden & Arcanus. When placed in the enhancer slots of a [Hephaestus Forge](../blocks/hephaestus-forge/) or Clibano, they either unlock specific rituals/recipes or modify essence costs and burn durations.
 
-Some Enhancers are not accessible in survival mode right now. The methods of obtaining them will be implemented in future updates. We decided to include them nonetheless to give modpack authors the chance to already use them in a creative way if desired.&#x20;
+* Enhancer Relics are **unstackable**, and **duplicate enhancers cannot be installed** in the same block at the same time.
+* All built-in enhancers are reusable indefinitely except for the **Soul Crimson Stone**, which reverts into a regular **Crimson Stone** after one ritual.
+* Some enhancers are not yet obtainable in survival mode; they are still included for creative use and custom data packs.
 
-Furthermore, their uses are currently unlimited. In a future update, we intend to add a renewable way of acquiring them. Once this happens, they will receive a use limit.
+{% hint style="info" %}
+Looking to customize enhancer effects or add your own? See the [Enhancers Datapack Guide](../datapack-guide/enhancers.md).
+{% endhint %}
 
-## Artisan Relic&#x20;
+### Summary
+
+| Enhancer Relic                                         | Hephaestus Forge Effect                                                              | Clibano Effect                                              | Survival Source                                                                          |
+| ------------------------------------------------------ | ------------------------------------------------------------------------------------ | ----------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| [Artisan Relic](enhancer-relics.md#artisan-relic)      | **-25%** Experience cost (`× 0.75`)                                                  | Unlocks rare alloy recipes                                  | Village Armorer, Toolsmith & Weaponsmith chests (**28%**)                                |
+| [Crescent Moon](enhancer-relics.md#crescent-moon)      | **-5% to -15%** Aureal cost (**-5% to -20%** during crescent moon phases)            | —                                                           | Not yet obtainable in survival                                                           |
+| [Crimson Stone](enhancer-relics.md#crimson-stone)      | **-50%** Ectoplasm cost (`× 0.5`)                                                    | **+30%** Ectoplasm burn duration (`150` → `195` ticks)      | Pillager Outpost chests (**18%**)                                                        |
+| [Soul Crimson Stone](enhancer-relics.md#soul-crimson-stone) | Sets **all** essence costs to **0** (**-100%**) once, then becomes a Crimson Stone | —                                                           | Not yet obtainable in survival                                                           |
+| [Elementarium](enhancer-relics.md#elementarium)        | Unlocks elemental rituals                                                            | —                                                           | Jungle Temple, Desert Pyramid & Underwater Ruin chests (**21%**)                         |
+| [Divine Pact](enhancer-relics.md#divine-pact)          | Unlocks celestial rituals                                                            | —                                                           | Not yet obtainable in survival                                                           |
+| [Maledictus Pact](enhancer-relics.md#maledictus-pact)  | Unlocks cursed rituals                                                               | —                                                           | Bastion Remnant Treasure Room chests (**18%**)                                           |
+
+## Artisan Relic
 
 <figure><img src="../../../../.gitbook/assets/Artisan Relic.png" alt=""><figcaption></figcaption></figure>
 
-The Artisan Relic can be used as an Enhancer in the Hephaestus Forge. It will reduce the required Experience essence cost by 25%. With a chance of 18% it can be found in the chests of Armorer, Toolsmith, or Weaponsmith villager buildings. &#x20;
-
-
+* **Hephaestus Forge:** Reduces required **Experience** essence by **25%** (multiplies Experience cost by `0.75`).
+* **Clibano:** Used to unlock rare alloy recipes (no built-in alloy recipe currently requires it, though data packs can reference it).
+* **Obtaining:** Found in Village **Armorer**, **Toolsmith**, and **Weaponsmith** chests (**28%** chance per chest).
 
 ## Crescent Moon
 
 <figure><img src="../../../../.gitbook/assets/Crescent Moon.png" alt=""><figcaption></figcaption></figure>
 
-The Cresent Moon Enhancer reduces the Aureal cost of rituals when used in the Hephaestus Forge. Depending on the time of the day the reduced amount differs between 10% during the night and 1% during the day.&#x20;
-
-This enhancer is currently not obtainable in survival.
-
-
+* **Hephaestus Forge:** Reduces required **Aureal** essence dynamically based on the moon's position in the sky and the current moon phase:
+  * **Normal moon phases:** **5%–15%** reduction (`× 0.95` at midday, `× 0.90` at sunrise/sunset, `× 0.85` at midnight).
+  * **Waxing Crescent & Waning Crescent phases:** **5%–20%** reduction (`× 0.95` at midday, `× 0.875` at sunrise/sunset, `× 0.80` at midnight).
+* **Obtaining:** Not currently obtainable in survival mode.
 
 ## Crimson Stone
 
 <figure><img src="../../../../.gitbook/assets/Crimson Stone.png" alt=""><figcaption></figcaption></figure>
 
-The Crimson Stone is all about Souls. When used it the Hephaestus Forge it will half the Souls essence cost and when used in the Clibano it will increase the burn duration of inputted Souls (Soon). Crimson Stones can be found in Pillager Outpost loot chests (18% chance).
-
-
+* **Hephaestus Forge:** Reduces required **Ectoplasm** essence by **50%** (multiplies Ectoplasm cost by `0.5`).
+* **Clibano:** Increases Ectoplasm burn duration by **30%** (multiplies duration by `1.3`, from `150` ticks / `7.5s` to `195` ticks / `9.75s` per Ectoplasm).
+* **Obtaining:** Found in **Pillager Outpost** chests (**18%** chance per chest).
 
 ## Soul Crimson Stone
 
 <figure><img src="../../../../.gitbook/assets/Soul Crimson Stone.png" alt=""><figcaption></figcaption></figure>
 
-The Soul Crimson Stone is an upgraded version of the normal Crimson Stone. Due to the power of the harnessed souls, this enhancer is able to completely remove the essence cost of one Hephaestus Forge ritual. After one use it loses its power and becomes a normal Crimson Stone.
-
-This enhancer is currently not obtainable in survival.
-
-
+* **Hephaestus Forge:** Reduces the required cost of **all essences** (Aureal, Ectoplasm, Blood, and Experience) to **0** (**100% reduction**) for one ritual. Once the ritual completes, the Soul Crimson Stone transforms into a regular **Crimson Stone**.
+* **Obtaining:** Not currently obtainable in survival mode.
 
 ## Elementarium
 
 <figure><img src="../../../../.gitbook/assets/Elementarium.png" alt=""><figcaption></figcaption></figure>
 
-The Elementarium Enhancer combines the power of the four elements and allows the creation of elemental items in the Hephaestus Forge. For example, it is required to create elemental prisms. With a chance of 18% this enhancer can be found in the following structures: Jungle Temples, Desert Pyramids, and Underwater Ruins.
-
-
+* **Hephaestus Forge:** Unlocks elemental rituals. Required to craft the **Sea Prism**, **Smelter Prism**, **Terrastomp Prism**, and **Whirlwind Prism**.
+* **Obtaining:** Found in **Jungle Temple**, **Desert Pyramid**, and **Underwater Ruin** (small and big) chests (**21%** chance per chest).
 
 ## Divine Pact
 
 <figure><img src="../../../../.gitbook/assets/Divine Pact.png" alt=""><figcaption></figcaption></figure>
 
-The Divine Pact Enhancer allows the creation of celestial items in the Hephaestus Forge.&#x20;
-
-This enhancer is currently not obtainable in survival.
-
-
+* **Hephaestus Forge:** Unlocks celestial rituals. Required to craft the **Soul Binding Crystal**.
+* **Obtaining:** Not currently obtainable in survival mode.
 
 ## Maledictus Pact
 
 <figure><img src="../../../../.gitbook/assets/Maledictus Pact.png" alt=""><figcaption></figcaption></figure>
 
-The Maledictus Pact Enhancer allows the creation of cursed items in the Hephaestus Forge. It can be found as loot in bastion treasure rooms with a chance of 18% per chest.&#x20;
+* **Hephaestus Forge:** Unlocks cursed rituals (no built-in ritual currently requires it, though data packs can reference it).
+* **Obtaining:** Found in **Bastion Remnant Treasure Room** chests (**18%** chance per chest).
