@@ -59,6 +59,7 @@
     * [Items](external-mods/forbidden-and-arcanus/wiki/items/README.md)
       * [Enhancer Relics](external-mods/forbidden-and-arcanus/wiki/items/enhancer-relics.md)
       * [Item Modifiers](external-mods/forbidden-and-arcanus/wiki/item-modifiers.md)
+      * [Quantum Catchers](external-mods/forbidden-and-arcanus/wiki/items/quantum-catchers.md)
     * [Ores & Worldgen](external-mods/forbidden-and-arcanus/wiki/ores.md)
     * [Trees](external-mods/forbidden-and-arcanus/wiki/miscellaneous.md)
     * [Mobs](external-mods/forbidden-and-arcanus/wiki/mobs.md)

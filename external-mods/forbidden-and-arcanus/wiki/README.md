@@ -46,6 +46,10 @@ Playing on **Minecraft 1.21.x**? Archived documentation for older mechanics and 
 [Item Modifiers](item-modifiers.md)
 {% endcontent-ref %}
 
+{% content-ref url="items/quantum-catchers.md" %}
+[Quantum Catchers](items/quantum-catchers.md)
+{% endcontent-ref %}
+
 ## World
 
 {% content-ref url="ores.md" %}

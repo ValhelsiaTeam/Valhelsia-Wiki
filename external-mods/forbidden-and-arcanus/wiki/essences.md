@@ -19,7 +19,7 @@ This page documents **26.4.1+** (F&A 2.9.0+). For Minecraft 1.21.x, see the [1.2
 | **[Hephaestus Forge](blocks/hephaestus-forge/README.md)** | Aureal, Ectoplasm, Blood, Experience    | Powers crafting rituals and Tier 2–5 Forge upgrades                                          |
 | **[Clibano](blocks/clibano.md)**                        | Ectoplasm (`250` capacity)              | Activates `1.5×` speed **Soul Fire** (`1` Ectoplasm per `150` ticks, or `195` with Crimson Stone) |
 | **[Essence Cauldron](blocks/essence-cauldron.md)**      | Aureal, Ectoplasm, Blood, Experience (`3,000` capacity) | Infuses dropped items into magical saplings and plants                                       |
-| **Player Aureal Pool**                                  | Aureal (`100` base max)                 | Personal energy spent by items such as Quantum Catchers and Boss Catchers                    |
+| **Player Aureal Pool**                                  | Aureal (`100` base max)                 | Personal energy spent by items such as [Quantum Catchers](items/quantum-catchers.md) and Boss Catchers |
 
 ## <mark style="color:purple;">Storing & Transferring Essences</mark>
 
