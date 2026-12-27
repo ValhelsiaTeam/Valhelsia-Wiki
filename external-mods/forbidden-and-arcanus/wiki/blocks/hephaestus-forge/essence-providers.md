@@ -8,7 +8,7 @@ description: Learn every way to gather, store, and supply Aureal, Ectoplasm, Blo
 This page documents **26.4.1+** (F&A 2.9.0+). For Minecraft 1.21.x, see the [1.21.x Essence Providers guide](../../1.21.x/blocks/hephaestus-forge/essence-providers.md).
 {% endhint %}
 
-Rituals in the [Hephaestus Forge](README.md) (and Soul Fire in the [Clibano](../clibano.md)) require up to four types of essence: **Aureal**, **Ectoplasm**, **Blood**, and **Experience**.
+Rituals in the [Hephaestus Forge](README.md), Soul Fire in the [Clibano](../clibano.md), and item infusion in an [Essence Cauldron](../essence-cauldron.md) use up to four types of essence: **Aureal**, **Ectoplasm**, **Blood**, and **Experience**.
 
 {% hint style="info" %}
 **Bulk Essence Storage (Utrem Jar):** Right-click a placed **Utrem Jar** with any essence-providing item to store up to **10,000** of that essence inside it. Breaking the filled Utrem Jar keeps its contents, and you can place the filled jar directly into any Hephaestus Forge or Clibano essence slot to transfer it.

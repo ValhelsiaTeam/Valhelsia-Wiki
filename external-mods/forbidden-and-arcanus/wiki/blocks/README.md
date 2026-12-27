@@ -8,6 +8,10 @@
 [clibano.md](clibano.md)
 {% endcontent-ref %}
 
+{% content-ref url="essence-cauldron.md" %}
+[essence-cauldron.md](essence-cauldron.md)
+{% endcontent-ref %}
+
 ### <img src="../../../../.gitbook/assets/Runic Tenebris Core.png" alt="" data-size="line"> **Runic Tenebris Core**
 
 To create it, you have to right click a Runic Tenebris Frame with a Dark Nether Star.

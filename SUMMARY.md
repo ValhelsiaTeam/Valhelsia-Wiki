@@ -70,6 +70,7 @@
       * [Hephaestus Forge](external-mods/forbidden-and-arcanus/wiki/blocks/hephaestus-forge/README.md)
         * [Essence Providers](external-mods/forbidden-and-arcanus/wiki/blocks/hephaestus-forge/essence-providers.md)
       * [Clibano](external-mods/forbidden-and-arcanus/wiki/blocks/clibano.md)
+      * [Essence Cauldron](external-mods/forbidden-and-arcanus/wiki/blocks/essence-cauldron.md)
     * [Ores](external-mods/forbidden-and-arcanus/wiki/ores.md)
     * [Mobs](external-mods/forbidden-and-arcanus/wiki/mobs.md)
     * [Trees](external-mods/forbidden-and-arcanus/wiki/miscellaneous.md)
@@ -79,3 +80,4 @@
       * [Enhancers](external-mods/forbidden-and-arcanus/wiki/datapack-guide/enhancers.md)
       * [Item Modifiers](external-mods/forbidden-and-arcanus/wiki/datapack-guide/item-modifiers.md)
       * [Clibano Molten Materials](external-mods/forbidden-and-arcanus/wiki/datapack-guide/clibano-molten-materials.md)
+      * [Essence Transformations](external-mods/forbidden-and-arcanus/wiki/datapack-guide/essence-transformations.md)
