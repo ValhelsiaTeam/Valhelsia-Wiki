@@ -6,106 +6,106 @@ description: >-
 
 # Hephaestus Forge
 
-The Hephaestus Forge is needed for every player that wants to dive deep into the world of forbidden magic. Gathering the required material for creating it might take a while, but it's worth the effort as it will open up the possibility of executing powerful rituals which can have various outcomes.&#x20;
+{% hint style="info" %}
+This page documents the **26.4.1+** Hephaestus Forge (F&A 2.9.0+). For Minecraft 1.21.x, see the [1.21.x Hephaestus Forge guide](../../1.21.x/blocks/hephaestus-forge/README.md).
+{% endhint %}
+
+The **Hephaestus Forge** is the central crafting multiblock in Forbidden & Arcanus. It channels four essences and pedestal sacrifices into rituals to forge relics, item modifier catalysts, high-tier armor, and Forge upgrades.
 
 ## <mark style="color:purple;">Setup</mark>
 
-To get started you will have to obtain the following materials:&#x20;
+To build the Hephaestus Forge base, gather the following materials:
 
-* 48 Polished Darkstone
-* 9 Arcane Chiseled Polished Darkstone
-* 4 Chiseled Arcane Polished Darkstone
-* 1 Mundabitur Dust
-* 1 Smithing Table
+* **48 Polished Darkstone**
+* **9 Gilded Chiseled Polished Darkstone**
+* **4 Chiseled Arcane Polished Darkstone**
+* **1 Smithing Table**
+* **1 Mundabitur Dust**
 
-<figure><img src="../../../../../.gitbook/assets/Hephaestus Forge Base Pattern.png" alt=""><figcaption><p>In the first step you'll need to build a pattern like this which will serve as the base for the Hephaestus Forge.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/hephaestus_altar.png" alt="Hephaestus Forge base pattern"><figcaption><p>Build this 9×9 base pattern first, then place the Smithing Table on the central Gilded Chiseled Polished Darkstone block.</p></figcaption></figure>
 
-After having built the above pattern, place the Smithing Table in the central spot above the Arcane Chiseled Polished Darkstone block. In order to transform it into the desired Hephaestus Forge you'll now only need to sneak and right-click with the Mundabitur Dust on the Smithing Table a bolt of corrupted lightning will strike the block and transform it.&#x20;
-
-**Congrats, you've successfully created your Hephaestus Forge!**
-
-## <mark style="color:purple;">Essences</mark>
-
-Now that you've set up your Hephaestus Forge a new menu will welcome you.
-
-<figure><img src="../../../../../.gitbook/assets/image (1).png" alt=""><figcaption><p>The menu of the Hephaestus Forge.</p></figcaption></figure>
-
-It might look a bit overwhelming at first, but it's very straightforward once you get used to it. Each ritual has one main ingredient that goes into the big slot in the middle. The four slots surrounding it can be used for enhancers. Some enhancers are required to start certain rituals while many enhancers are optional and provide useful advantages such as reduced essence costs.&#x20;
-
-
+Once the base is built, place the **Smithing Table** in the center and **sneak + right-click** it with **Mundabitur Dust**. A bolt of corrupted lightning will strike the Smithing Table and transform it into a Tier 1 **Hephaestus Forge**.
 
 {% hint style="info" %}
-See [enhancer-relics.md](../../items/enhancer-relics.md "mention") for explanations of the different available Enhancers.
+If any blocks are missing or misplaced when you click the Smithing Table with Mundabitur Dust, an in-world **Multiblock Hint** overlay highlights the exact blocks still needed. Holding one of the required blocks highlights where it belongs.
 {% endhint %}
 
+<figure><img src="../../../../../.gitbook/assets/hephaestus_forge_multiblock_hint.jpg" alt="Hephaestus Forge Multiblock Hint overlay"><figcaption><p>The in-world Multiblock Hint highlighting missing Polished Darkstone, Gilded Chiseled Polished Darkstone, and Chiseled Arcane Polished Darkstone blocks.</p></figcaption></figure>
 
+## <mark style="color:purple;">Menu & Essences</mark>
 
-You might have noticed that the menu contains 4 different bars. These all represent a different essence type. To fill these bars, you can use the slots on the side of the screen.&#x20;
+Opening the Hephaestus Forge displays:
 
-The four essence types are:
+<figure><img src="../../../../../.gitbook/assets/hephaestus_forge_gui.jpg" alt="Hephaestus Forge menu interface"><figcaption><p>The Hephaestus Forge menu (Tier 1) showing the center main slot, 4 enhancer slots (1 unlocked per tier up to Tier 4), 4 essence bars, and side essence input slots.</p></figcaption></figure>
 
-* Aureal
-* Souls
-* Blood
-* Experience
+* **Main Slot (center):** Holds the ritual's main ingredient (and receives the crafted result item).
+* **4 Enhancer Slots (around the main slot):** Hold [Enhancer Relics](../../items/enhancer-relics.md). Enhancer slots unlock progressively as you upgrade the Forge (1 slot at Tier 1 up to all 4 slots at Tier 4+). Some rituals require specific enhancers (such as Elementarium or Divine Pact), while others reduce essence costs. Duplicate enhancers cannot be installed at the same time.
+* **4 Essence Bars & Input Slots:** Store the four essence types consumed by rituals:
+  * **Aureal**
+  * **Ectoplasm**
+  * **Blood**
+  * **Experience**
 
-Each ritual requires a different set of essences to start.
+Looking directly at the Hephaestus Forge in-world also shows a floating overlay with its current stored essence levels:
 
-
+<figure><img src="../../../../../.gitbook/assets/hephaestus_forge_label.jpg" alt="Hephaestus Forge floating essence label"><figcaption><p>Looking at the Hephaestus Forge displays its current stored essences in-world.</p></figcaption></figure>
 
 {% hint style="info" %}
-A list of all ways to gain essences can be found here: [essence-providers.md](essence-providers.md "mention")
+See [Essence Providers](essence-providers.md) for every way to collect and store the four essences, and [Enhancer Relics](../../items/enhancer-relics.md) for all enhancer effects.
 {% endhint %}
 
 ## <mark style="color:purple;">Pedestals</mark>
 
-Every ritual you execute will require you to sacrifice certain items which need to be placed on Pedestals. Obtaining these Pedestals should be your next step. Most rituals will only need 6 Pedestals while others may require you to use all 8 available spots for Pedestals.&#x20;
+Rituals require additional ingredients placed on **Pedestals** surrounding the Hephaestus Forge. Up to **8 Pedestals** can be placed on the 8 outer **Gilded Chiseled Polished Darkstone** blocks of the base.
 
-Currently Forbidden & Arcanus has two types of Pedestals - the normal Darkstone Pedestal and the Magnetized Darkstone Pedestal.&#x20;
+There are two types of Pedestals:
 
-<figure><img src="../../../../../.gitbook/assets/Pedestal Types.png" alt=""><figcaption><p>The two different Pedestal types.</p></figcaption></figure>
+* **Darkstone Pedestal:** Standard pedestal; right-click to place or retrieve an item.
+* **Magnetized Darkstone Pedestal:** Created by using a **Ferrognetic Mixture** on a Darkstone Pedestal. Automatically picks up dropped items tossed onto it, making ritual automation easier.
 
-When just starting your journey, you'll want to go with the default Darkstone Pedestals for now. You can later turn them into their Magnetized variant by using a Ferrognetic Mixture created through a ritual on them. Magnetized Darkstone Pedestals have the advantage that they automatically display items thrown upon them - this unique property can for example be used to partially automate rituals.&#x20;
+<figure><img src="../../../../../.gitbook/assets/Pedestal Types.png" alt="Darkstone Pedestal and Magnetized Darkstone Pedestal"><figcaption><p>The two Pedestal types: Darkstone Pedestal and Magnetized Darkstone Pedestal.</p></figcaption></figure>
 
-## <mark style="color:purple;">Arcane Crystal Obelisk</mark>&#x20;
+## <mark style="color:purple;">Arcane Crystal Obelisk</mark>
 
-Gathering the required essences for a ritual can be tedious - luckily Aureal can be automated with the help of Obelisks. When placed in one of the spots where normally a Pedestal would go, it will slowly fill up the Aureal bar in the Hephaestus Forge.&#x20;
+Aureal can be generated passively using **Arcane Crystal Obelisks**. Place **2 Arcane Crystal Blocks** on top of **1 Arcane Polished Darkstone** block, then right-click with **Mundabitur Dust** to form the obelisk.
 
-In order to create an Obelisk you'll have to place 2 Arcane Crystal Blocks on top of an Arcane Polished Darkstone Block. To complete the transformation, you'll have to once again use Mundabitur Dust.&#x20;
+When placed within **4 blocks** of a Hephaestus Forge (such as on one of the pedestal spots), each active obelisk generates **1 Aureal every 100 ticks (5 seconds)** directly into the Forge.
 
-<figure><img src="../../../../../.gitbook/assets/2023-02-09_19.21.08.png" alt=""><figcaption><p>Left: the structure before the transformation. Right: the finished Arcane Crystal Obelisk.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/2023-02-09_19.21.08.png" alt="Arcane Crystal Obelisk before and after transformation"><figcaption><p>Left: the structure before transformation. Right: the finished Arcane Crystal Obelisk.</p></figcaption></figure>
 
-Your finished Hephaestus Forge setup might now look like this from above:
+<figure><img src="../../../../../.gitbook/assets/2023-02-09_18.17.12.png" alt="Completed Hephaestus Forge setup from above"><figcaption><p>Example Hephaestus Forge setup with Pedestals and an Arcane Crystal Obelisk.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/2023-02-09_18.17.12.png" alt=""><figcaption></figcaption></figure>
+## <mark style="color:purple;">Starting a Ritual</mark>
 
-## <mark style="color:purple;">Starting a ritual</mark>
+1. Place the ritual's main ingredient in the Forge's center slot, all required pedestal items on the surrounding Pedestals, and any required enhancers in the enhancer slots.
+2. Fill the Forge's essence bars to at least the required amounts (after any enhancer discounts). When everything matches a valid ritual, an indicator ring appears around the Forge.
+3. Right-click the Hephaestus Forge with any **[Blacksmith Gavel](../../items/#blacksmith-gavel)** (starting a ritual consumes **50 durability** from the gavel).
 
-After placing all required items on the pedestals and filling the essence bars to the needed amount, you might start the desired ritual. In order to do this, you'll simply have to craft a [Blacksmith Gavel ](../../items/#blacksmith-gavel)and right-click the Hephaestus Forge with it.
+Most rituals take **500 ticks (25 seconds)** to complete. If multiple rituals match the same items, the Forge prioritizes the ritual requiring the most enhancers.
 
-After 25 seconds the ritual has been completed.&#x20;
+## <mark style="color:purple;">Tiers & Upgrading</mark>
 
-## <mark style="color:purple;">Upgrading your Forge</mark>
+The Hephaestus Forge has **5 tiers**. Higher tiers unlock more advanced rituals and increase maximum essence storage:
 
-The Hephaestus Forge comes in 5 different tiers. When you first create it, it will be tier 1 which is enough for simple rituals but won't suffice for executing more advanced rituals. Upgrading your Forge tier will allow you to store a larger number of essences in the Hephaestus Forge and thus allow you to execute new rituals.
+| Tier | Enhancer Slots | Max Aureal | Max Ectoplasm | Max Blood | Max Experience |
+| ---- | -------------- | ---------- | ------------- | --------- | -------------- |
+| **1** | `1` | `1,000` | `10` | `10,000` | `900` |
+| **2** | `2` | `3,000` | `50` | `15,000` | `1,350` |
+| **3** | `3` | `5,000` | `100` | `30,000` | `2,500` |
+| **4** | `4` | `10,000` | `500` | `50,000` | `5,000` |
+| **5** | `4` | `20,000` | `1,000` | `100,000` | `7,500` |
 
-The upgrading needs to be started with special upgrading rituals. Unlike default rituals, these won't create a result item, but advance your Hephaestus Forge by one tier after they have been completed. Below you can find the instructions for these special rituals.
+### Tier Upgrade Rituals
 
-### Tier 2
+To advance to the next tier, perform the corresponding upgrade ritual at your current Forge tier (all upgrade rituals require the exact previous tier):
 
-<figure><img src="../../../../../.gitbook/assets/Tier_-_2.png" alt=""><figcaption></figcaption></figure>
+| Target Tier | Main Ingredient | Pedestal Ingredients | Required Essences |
+| ----------- | --------------- | -------------------- | ----------------- |
+| **Tier 2** | `1×` Edelwood Planks | `4×` Arcane Crystal, `4×` Spawner Scrap | `500` Aureal, `10` Ectoplasm, `6,000` Blood |
+| **Tier 3** | `1×` Chiseled Polished Darkstone | `4×` Arcane Crystal, `4×` Deorum Ingot | `1,000` Aureal, `50` Ectoplasm, `9,000` Blood |
+| **Tier 4** | `1×` Chiseled Polished Darkstone | `4×` Stellarite Piece, `4×` Rune | `2,000` Aureal, `100` Ectoplasm, `12,000` Blood |
+| **Tier 5** | `1×` Stellarite Block | `4×` Sculk Catalyst, `2×` Dark Nether Star, `2×` Dragon Scale | `5,000` Aureal, `500` Ectoplasm, `20,000` Blood |
 
-### Tier 3
-
-<figure><img src="../../../../../.gitbook/assets/Tier_-_3.png" alt=""><figcaption></figcaption></figure>
-
-### Tier 4
-
-<figure><img src="../../../../../.gitbook/assets/Tier_-_4.png" alt=""><figcaption></figcaption></figure>
-
-### Tier 5
-
-<figure><img src="../../../../../.gitbook/assets/Tier_-_5.png" alt=""><figcaption></figcaption></figure>
-
-##
-
+{% hint style="info" %}
+Pack developers can customize or add rituals via data packs — see the [Hephaestus Forge Rituals Datapack Guide](../../datapack-guide/hephaestus-forge-rituals.md).
+{% endhint %}

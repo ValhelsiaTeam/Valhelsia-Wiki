@@ -1,46 +1,51 @@
 ---
-description: This page shows all ways you can gain the needed essences for your rituals.
+description: Learn every way to gather, store, and supply Aureal, Ectoplasm, Blood, and Experience essences.
 ---
 
 # Essence Providers
 
-## Aureal
-
-If you want to use items to provide the needed Aureal you'll need to use normal Aureal Bottles or their Splash variant.
-
-Alternatively, the Aureal production can be automated using Arcane Crystal Obelisks.&#x20;
-
 {% hint style="info" %}
-A guide to these Obelisks can be found here: [#arcane-crystal-obelisk](./#arcane-crystal-obelisk "mention")
+This page documents **26.4.1+** (F&A 2.9.0+). For Minecraft 1.21.x, see the [1.21.x Essence Providers guide](../../1.21.x/blocks/hephaestus-forge/essence-providers.md).
 {% endhint %}
 
-<table><thead><tr><th width="475">Item</th><th>Amount</th></tr></thead><tbody><tr><td><img src="../../../../../.gitbook/assets/Aureal Bottle.png" alt="" data-size="line"> Aureal Bottle</td><td>35</td></tr><tr><td><img src="../../../../../.gitbook/assets/Splash Aureal Bottle.png" alt="" data-size="line"> Splash Aureal Bottle</td><td>30</td></tr></tbody></table>
-
-## Souls
-
-There are currently two ways to acquire souls, but both need a Soul Extractor.
-
-1. &#x20;Suck the Souls out of their beloved Sand with the Soul Extractor and turn Soul Sand into Soulless Sand.
-2. &#x20;In your world, you may occasionally run across the path of a Lost Soul. These poor little fellows got lost and now wander aimlessly through the world. They are pretty adorable and get easily scared. However, if you want you can catch them with your Soul Extractor. \
-   \
-   Lost Souls come in three different variations: the default white ones, the blue Corrupt Lost Souls, and the pinkish Enchanted Lost Souls.&#x20;
-
-<table><thead><tr><th width="475">Item</th><th>Amount</th></tr></thead><tbody><tr><td><img src="../../../../../.gitbook/assets/Soul.png" alt="" data-size="line"> Soul</td><td>1</td></tr><tr><td><img src="../../../../../.gitbook/assets/Corrupt Soul.png" alt="" data-size="line"> Corrupt Soul</td><td>1</td></tr><tr><td><img src="../../../../../.gitbook/assets/Enchanted Soul.png" alt="" data-size="line"> Enchanted Soul</td><td>10</td></tr></tbody></table>
-
-## Blood
-
-For this essence you'll need to get your fingers dirty and sacrifice entities.&#x20;
-
-Either directly hurt entities near the forge and their blood will directly fill the essence bar or craft a Mystical Dagger and damage entities while having a Test Tube in your inventory.&#x20;
-
-## Experience
-
-Gaining experience is usually pretty simple, but you'll now need it in item form now. If you didn't know, the Black Hole is perfect for this as it absorbs all experience orbs and spits out Xpetrified Orbs after a while.
+Rituals in the [Hephaestus Forge](README.md) (and Soul Fire in the [Clibano](../clibano.md)) require up to four types of essence: **Aureal**, **Ectoplasm**, **Blood**, and **Experience**.
 
 {% hint style="info" %}
-A full explanation of the Black Hole can be found here: [#black-hole](../#black-hole "mention")
+**Bulk Essence Storage (Utrem Jar):** Right-click a placed **Utrem Jar** with any essence-providing item to store up to **10,000** of that essence inside it. Breaking the filled Utrem Jar keeps its contents, and you can place the filled jar directly into any Hephaestus Forge or Clibano essence slot to transfer it.
 {% endhint %}
 
-Alternatively, did you know that the Hephaestus Forge can also remove enchantments from your tools to gain experience? Simply put your tools in the experience slot and all enchantments on that item will be magically turned into experience to fill the bar.&#x20;
+<figure><img src="../../../../../.gitbook/assets/essence_utrem_jars.jpg" alt="Filled Essence Utrem Jars"><figcaption><p>Utrem Jars filled with Aureal, Ectoplasm, Blood, and Experience.</p></figcaption></figure>
 
-<table><thead><tr><th width="475">Item</th><th>Amount</th></tr></thead><tbody><tr><td><img src="../../../../../.gitbook/assets/Xpetrified Orb.png" alt="" data-size="line"> Xpetrified Orb</td><td>91</td></tr><tr><td><img src="../../../../../.gitbook/assets/Experience Bottle.png" alt="" data-size="line"> Experience Bottle (Bottle o' Enchanting)</td><td>15</td></tr></tbody></table>
+## <mark style="color:purple;">Aureal</mark>
+
+* **Item Sources:** Insert **Aureal Bottles** or **Splash Aureal Bottles** into the Forge's Aureal slot.
+* **Passive Generation:** Place an **[Arcane Crystal Obelisk](README.md#arcane-crystal-obelisk)** within **4 blocks** of the Hephaestus Forge to passively generate **1 Aureal every 5 seconds (100 ticks)**.
+
+<table><thead><tr><th width="475">Item / Source</th><th>Amount</th></tr></thead><tbody><tr><td><img src="../../../../../.gitbook/assets/Aureal Bottle.png" alt="" data-size="line"> Aureal Bottle</td><td>35</td></tr><tr><td><img src="../../../../../.gitbook/assets/Splash Aureal Bottle.png" alt="" data-size="line"> Splash Aureal Bottle</td><td>30</td></tr><tr><td><img src="../../../../../.gitbook/assets/Arcane Crystal Obelisk.png" alt="" data-size="line"> Arcane Crystal Obelisk</td><td>1 / 5s (passive)</td></tr></tbody></table>
+
+## <mark style="color:purple;">Ectoplasm</mark>
+
+There are two main ways to gather Ectoplasm:
+
+1. **Soul Extractor on Soul Sand:** Hold right-click on **Soul Sand** (`35` ticks) with a **Soul Extractor** to convert it into **Soulless Sand** and store **21 Ectoplasm** inside the extractor (capacity **1,500 Ectoplasm**). Place the Soul Extractor into the Hephaestus Forge's or Clibano's Ectoplasm slot (or right-click an Utrem Jar) to transfer the stored Ectoplasm.
+2. **Lost Souls:** Occasionally spawn wandering through the world, or can be spawned when killing mobs with the **Soul Looting** enchantment (**5% chance per level**). Killing Lost Souls drops Soul items in three variants: **Soul**, **Corrupt Soul**, and **Enchanted Soul**.
+
+<table><thead><tr><th width="475">Item</th><th>Amount</th></tr></thead><tbody><tr><td><img src="../../../../../.gitbook/assets/Soul.png" alt="" data-size="line"> Soul</td><td>1</td></tr><tr><td><img src="../../../../../.gitbook/assets/Corrupt Soul.png" alt="" data-size="line"> Corrupt Soul</td><td>1</td></tr><tr><td><img src="../../../../../.gitbook/assets/Enchanted Soul.png" alt="" data-size="line"> Enchanted Soul</td><td>10</td></tr><tr><td>Ectoplasm Bottle</td><td>21</td></tr><tr><td><img src="../../../../../.gitbook/assets/Soul Extractor.png" alt="" data-size="line"> Soul Extractor</td><td>Up to 1,500 stored (21 per Soul Sand)</td></tr></tbody></table>
+
+## <mark style="color:purple;">Blood</mark>
+
+Blood is gathered by damaging living entities:
+
+* **Near the Forge:** Any living entity damaged within **5 blocks** of the Hephaestus Forge adds **20 Blood per 1 damage dealt** (40 Blood per heart) directly to the Forge's Blood bar.
+* **Test Tube:** Hold a **Test Tube** in your **offhand** while melee-attacking mobs to collect **20 Blood per 1 damage dealt** (up to **3,000 Blood** per Blood Test Tube). Insert the filled Blood Test Tube into the Forge's Blood slot to transfer its Blood.
+
+<table><thead><tr><th width="475">Item / Source</th><th>Amount</th></tr></thead><tbody><tr><td>Entity damage within 5 blocks of the Forge</td><td>20 per 1 damage (40 / heart)</td></tr><tr><td><img src="../../../../../.gitbook/assets/Test Tube.png" alt="" data-size="line"> Blood Test Tube (offhand melee damage)</td><td>Up to 3,000 stored (20 per 1 damage)</td></tr></tbody></table>
+
+## <mark style="color:purple;">Experience</mark>
+
+Experience must be supplied in item form:
+
+* **Black Hole → Condensed Experience:** Drop experience orbs (or XP items) into a [Black Hole](../#black-hole). For every **91 Experience** absorbed, the Black Hole ejects **1 Condensed Experience**.
+* **Bottle o' Enchanting:** Can also be inserted directly into the Experience slot.
+
+<table><thead><tr><th width="475">Item</th><th>Amount</th></tr></thead><tbody><tr><td>Condensed Experience</td><td>91</td></tr><tr><td><img src="../../../../../.gitbook/assets/Experience Bottle.png" alt="" data-size="line"> Bottle o' Enchanting (Experience Bottle)</td><td>15</td></tr></tbody></table>

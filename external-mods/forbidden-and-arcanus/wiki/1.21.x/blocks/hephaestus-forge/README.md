@@ -6,6 +6,10 @@ description: >-
 
 # Hephaestus Forge
 
+{% hint style="info" %}
+This page covers the Hephaestus Forge in **Minecraft 1.21.x**. For 26.4.1+, see the [latest Hephaestus Forge guide](../../../blocks/hephaestus-forge/README.md).
+{% endhint %}
+
 The Hephaestus Forge is needed for every player that wants to dive deep into the world of forbidden magic. Gathering the required material for creating it might take a while, but it's worth the effort as it will open up the possibility of executing powerful rituals which can have various outcomes.&#x20;
 
 ## <mark style="color:purple;">Setup</mark>
