@@ -4,6 +4,10 @@ description: A guide for pack devs for configuring F&A.
 
 # Datapack Guide
 
+{% hint style="info" %}
+This guide is being updated for **Minecraft 26.4.1+** (F&A 2.9.0+). For older 1.21.x versions, see the [1.21.x Datapack Guide](../1.21.x/datapack-guide/README.md).
+{% endhint %}
+
 In recent Minecraft versions more and more content is defined through .json files in datapacks. We support this movement and try to make as many features as possible data-driven. \
 
 
