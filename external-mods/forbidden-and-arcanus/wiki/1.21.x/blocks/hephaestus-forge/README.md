@@ -58,7 +58,7 @@ Each ritual requires a different set of essences to start.
 
 
 {% hint style="info" %}
-A list of all ways to gain essences can be found here: [essence-providers.md](../../../blocks/hephaestus-forge/essence-providers.md "mention")
+A list of all ways to gain essences can be found here: [essence-providers.md](essence-providers.md "mention")
 {% endhint %}
 
 ## <mark style="color:purple;">Pedestals</mark>
