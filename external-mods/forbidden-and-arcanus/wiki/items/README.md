@@ -1,151 +1,115 @@
+---
+description: Overview of tools, armor, weapons, and utility items in Forbidden & Arcanus.
+---
+
 # Items
+
+## <mark style="color:purple;">Dedicated Guides</mark>
+
+{% content-ref url="enhancer-relics.md" %}
+[Enhancer Relics](enhancer-relics.md)
+{% endcontent-ref %}
+
+{% content-ref url="../item-modifiers.md" %}
+[Item Modifiers](../item-modifiers.md)
+{% endcontent-ref %}
+
+{% content-ref url="quantum-catchers.md" %}
+[Quantum Catchers](quantum-catchers.md)
+{% endcontent-ref %}
 
 ## <mark style="color:purple;">Tools</mark>
 
-### <img src="../../../../.gitbook/assets/Soul Extractor.png" alt="" data-size="line"> **Soul Extractor**&#x20;
+### <img src="../../../../.gitbook/assets/Soul Extractor.png" alt="" data-size="line"> **Soul Extractor**
 
-Hold right-click on [Soul Sand](https://minecraft.fandom.com/wiki/Soul\_Sand) to get a Soul, the Soul Sand will turn into Soulless Sand.
+Hold right-click on [Soul Sand](https://minecraft.wiki/w/Soul\_Sand) (`35` ticks) to convert it into **Soulless Sand** and store **21 [Ectoplasm](../essences.md#ectoplasm)** inside the extractor (up to **1,500 Ectoplasm** capacity). Insert the Soul Extractor directly into a [Hephaestus Forge](../blocks/hephaestus-forge/README.md) or [Clibano](../blocks/clibano.md) Ectoplasm slot, or right-click an **Utrem Jar** or **Cauldron** to transfer the stored Ectoplasm.
 
-### <img src="../../../../.gitbook/assets/Bone Sword.png" alt="" data-size="line"><img src="../../../../.gitbook/assets/Bone Pickaxe.png" alt="" data-size="line"><img src="../../../../.gitbook/assets/Bone Axe.png" alt="" data-size="line"><img src="../../../../.gitbook/assets/Bone Shovel.png" alt="" data-size="line"><img src="../../../../.gitbook/assets/Bone Hoe.png" alt="" data-size="line"> **Bone Tools**
+### **Blacksmith Gavel**
 
-| Information                                                          |                                                                                |
-| -------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| [**Durability**](https://minecraft.fandom.com/wiki/Item\_durability) | 131                                                                            |
-| **Attack Damage**                                                    | <p>Sword: 5</p><p>Pickaxe: 3</p><p>Axe: 7</p><p>Shovel: 3.5</p><p>Hoe: 1</p>   |
-| **Attack Speed**                                                     | <p>Sword: 1.6</p><p>Pickaxe: 1.2</p><p>Axe: 1</p><p>Shovel: 1</p><p>Hoe: 2</p> |
+Blacksmith Gavels come in six tiers (**Wooden**, **Stone**, **Golden**, **Iron**, **Diamond**, and **Netherite**). They work as heavy pickaxes and slow, hard-hitting melee weapons with two special abilities:
 
-Besides the use as a tool, they can also be used as Bone Meal. They are craftable like the vanilla tools with Bone as Steak and Bone Block.
-
-{% hint style="warning" %}
-The Bones Tools are no longer available since the 2.0 update.
-{% endhint %}
-
-### <mark style="color:purple;">Blacksmith Gavel</mark>
-
-Blacksmith Gavels are a new tool type like Pickaxes or Shovels. Just like Pickaxes they can be used to mine stone-related blocks at a higher speed. Furthermore, they have pretty high attack damage making them a viable weapon, though, at the cost of a lower attack speed.
-
-Due to their enhanced mining technique Gavels have a 30% chance of duplicating mined Ores.
+* **Ore Duplication:** Mining ores without Silk Touch has a **30% chance** to double the dropped ore items.
+* **Starting Rituals:** Right-click a [Hephaestus Forge](../blocks/hephaestus-forge/README.md) with any Blacksmith Gavel to start a valid ritual (consumes **50 durability** per ritual).
 
 {% hint style="info" %}
-If you want to blacklist an ore from this mechanic you can add it to the `forbidden_arcanus/tags/blocks/blacksmith_gavel_unaffected` block tag
+Modpack authors can exclude specific ores from gavel duplication using the `#forbidden_arcanus:blacksmith_gavel_unaffected` block tag.
 {% endhint %}
 
-<figure><img src="../../../../.gitbook/assets/Blacksmith Gavel - Ore Duplication.png" alt=""><figcaption><p>A Gold Ore Block that dropped two Raw Gold when mined with the Gavel.</p></figcaption></figure>
-
-Besides the use as a normal tool Blacksmith Gavels are also needed to start rituals in the [Hephaestus Forge](../blocks/#hephaestus-forge). Every Gavel has a remaining ritual uses counter in their tooltip that shows how many rituals this item can still be used for. More advanced Gavel variants can be used more often.&#x20;
-
-To start a ritual simply right-click with the Gavel on the Forge after inserting all required items and essences.
-
-<figure><img src="../../../../.gitbook/assets/Blacksmith Gavel - Tooltip.png" alt=""><figcaption><p>Tooltip showing the remaining ritual uses.</p></figcaption></figure>
-
-
-
-### <img src="../../../../.gitbook/assets/Quantum Catcher.png" alt="" data-size="line"> **Quantum Catcher**
-
-The Quantum Catcher can be used to capture and transport [entities](https://minecraft.fandom.com/wiki/Entity). To obtain it, you can combine [Spawner Scrap](./#spawner-scrap) and an Arcane Crystal Block in a [Smithing Table](https://minecraft.fandom.com/wiki/Smithing\_Table).
+<figure><img src="../../../../.gitbook/assets/Blacksmith Gavel - Ore Duplication.png" alt="Blacksmith Gavel ore duplication"><figcaption><p>A Gold Ore block dropping doubled Raw Gold when mined with a Blacksmith Gavel.</p></figcaption></figure>
 
 ### <img src="../../../../.gitbook/assets/Edelwood Bucket.png" alt="" data-size="line"> **Edelwood Bucket**
 
-An Edelwood Bucket can hold multiple [fluids](https://minecraft.fandom.com/wiki/Liquid) at once (4 buckets for water and 3buckets for lava). Can also hold stews and some small [entities](https://minecraft.fandom.com/wiki/Entity). The Edelwood Bucket will require the Permafrost enchantment in order to hold lava safely.
+A multi-capacity bucket crafted from Edelwood that can hold multiple scoops of a single fluid or material at once: up to **4 Water**, **3 Lava**, **4 Milk**, or **3 Powder Snow**.
 
-## <mark style="color:purple;">Combat</mark>
+## <mark style="color:purple;">Combat & Armor</mark>
 
 ### <img src="../../../../.gitbook/assets/Draco Arcanus Scepter.png" alt="" data-size="line"> **Draco Arcanus Scepter**
 
-It can shoot powerful energy balls, when an energy ball hits a mob it summons a lightning bolt. It is used like a bow but shoots automatically after a while.
+Hold right-click (`30` ticks, `10`-tick cooldown) to fire an **Energy Ball** that calls down lightning on impact.
 
-## <mark style="color:purple;">Miscellaneous</mark>
+### **Special Arrows**
 
-### <img src="../../../../.gitbook/assets/Orb Of Temporary Flight.png" alt="" data-size="line"> **Orb Of Temporary Flight**&#x20;
+* **Boom Arrow:** Triggers an explosion on hitting a living entity (explosion radius and block damage are configurable).
+* **Draco Arcanus Arrow:** Spawns a lingering Dragon's Breath cloud of **Instant Damage II** (expanding from radius `2` to `7` over `20` seconds) upon hitting a living entity.
 
-It can be found in treasure chests from [End City](https://minecraft.fandom.com/wiki/End\_City). When using it, it grants you 5 minutes of flight.
+### **Draco Arcanus & Tyr Armor**
 
-### <img src="../../../../.gitbook/assets/Utrem Jar.png" alt="" data-size="line"><img src="../../../../.gitbook/assets/Water Utrem Jar.png" alt="" data-size="line"><img src="../../../../.gitbook/assets/Lava Utrem Jar.png" alt="" data-size="line"><img src="../../../../.gitbook/assets/Pixie Utrem Jar.png" alt="" data-size="line"><img src="../../../../.gitbook/assets/Corrupted Utrem Jar.png" alt="" data-size="line"> **Utrem Jar**&#x20;
+High-tier armor sets forged in the [Hephaestus Forge](../blocks/hephaestus-forge/README.md) that passively regenerate your personal **[Aureal](../essences.md#aureal)** every **5 seconds**:
 
-To get an Pixie Utrem Jar you have to right-click on an Utrem Jar with a Pixie in your hand, it's the same with Corrupted Pixie to get Corrupted Pixie Utrem Jar. You can also put water or lava in Utrem Jars with a bucket in your hand, allowing you to store lava without taking up space in chests.
+| Armor Set        | Defense (Boots / Legs / Chest / Helm) | Toughness | Knockback Res. | Aureal Regen (per piece / full set) |
+| ---------------- | ------------------------------------- | --------- | -------------- | ----------------------------------- |
+| **Draco Arcanus**| `6 / 8 / 10 / 6`                      | `2.0`     | `0.0`          | `+1 / +1 / +2 / +1` (**+5** / 5s)   |
+| **Tyr**          | `7 / 10 / 12 / 8`                     | `3.0`     | `0.1`          | `+2 / +3 / +3 / +2` (**+10** / 5s)  |
 
-### <img src="../../../../.gitbook/assets/Dragon Scale.png" alt="" data-size="line"> **Dragon Scale**
+*(Tyr Armor is created by transmuting Draco Arcanus Armor pieces in a Tier 4 Hephaestus Forge ritual, preserving enchantments and item modifiers.)*
 
-You can craft Dragon Scale with a Mystical Dagger and a Dragon Head, you just need to put them in a crafting grid. The Dragon Scale is used in the crafts of Draco Arcanus Tools and Armors.
+## <mark style="color:purple;">Utility & Materials</mark>
 
-### <img src="../../../../.gitbook/assets/Golden Orchid Seeds.png" alt="" data-size="line"> **Golden Orchid Seeds**
+### <img src="../../../../.gitbook/assets/Spectral Eye Amulet.png" alt="" data-size="line"> **Spectral Eye Amulet**
 
-Seeds can be anbtained by crafting a Yellow Orchid with a Arcane Gold Ingot. Allows you to grow a Golden Orchid which when harvested gives you an Arcane Gold Nugget.
+While in your inventory and activated, grants **Spectral Vision**, highlighting nearby entities with a glowing outline. Right-click the amulet in hand to toggle it on or off.
 
-### <img src="../../../../.gitbook/assets/Seed Bullet.png" alt="" data-size="line"> **Seed Bullet**
-
-By throwing it, at the time of the burst of the Seed Bullet this one will drop a seed randomly (as for example: a potato, carrot, etc...). To craft a Seed Bullet, you will need an Arcane Crystal Dust and 4 seeds.
-
-{% hint style="warning" %}
-This item has been removed in the 1.17.1 version. It will be added back at a later point.
-{% endhint %}
-
-### <img src="../../../../.gitbook/assets/Chorus Pearl.png" alt="" data-size="line"> **Chorus Pearl**
-
-Throwing it on an entity will make it teleport away in a 50 blocks radius.
-
-{% hint style="warning" %}
-This item has been removed in the 1.17.1 version. It will be added back at a later point.
-{% endhint %}
-
-### <img src="../../../../.gitbook/assets/Spectral Eye Amulet.png" alt="" data-size="line"> **Spectral Eye Amulet**&#x20;
-
-Applies the [Glowing effect](https://minecraft.fandom.com/wiki/Glowing) to all entities near the player when it's in your inventory.
-
-![](<../../../../.gitbook/assets/Glowing Effect.png>)
-
-### <img src="../../../../.gitbook/assets/Xpetrified Orb.png" alt="" data-size="line"> **Xpetrified Orb**
-
-Use by right clicking on it to get 91 Experience points, or save them to combine with Stellarite Piece to create [Eternal Stella](./#eternal-stella).
-
-### <img src="../../../../.gitbook/assets/Eternal Stella.png" alt="" data-size="line"> **Eternal Stella**
-
-**Obtaining:**
-
-{% tabs %}
-{% tab title="1.17+" %}
-The recipe has been replaced with a [Hephaestus Forge](../blocks/#hephaestus-forge) ritual.
-
-Place a Diamond in the main slot of the Forge. On the Darkstone Pedestals you need 3 [Xpetrified Orbs](./#xpetrified-orb) and 1 Stellarite Piece.
-{% endtab %}
-
-{% tab title="1.16.5" %}
-Crafted from 4 Xpetrified Orbs and a Stellarite Piece.
-{% endtab %}
-{% endtabs %}
-
-**Usage:**
-
-It can be right-clicked up to three times to fully repair all items in your inventory. Combine it in a [Smithing Table](https://minecraft.fandom.com/wiki/Smithing\_Table) with an item to apply the Indestructible enchantment (before 1.17) or the Eternal modifier (1.17+). This will consume the Eternal Stella.
-
-The Indestructible enchantment/Eternal modifier is not compatible with the [Mending](https://minecraft.fandom.com/wiki/Mending) and [Unbreaking](https://minecraft.fandom.com/wiki/Unbreaking) enchantments.
+<figure><img src="../../../../.gitbook/assets/Glowing Effect.png" alt="Spectral Eye Amulet glowing effect"><figcaption><p>Entities highlighted while the Spectral Eye Amulet is active.</p></figcaption></figure>
 
 ### <img src="../../../../.gitbook/assets/Mundabitur Dust.png" alt="" data-size="line"> **Mundabitur Dust**
 
-Mundabitur Dust can be used to craft Arcane Gold Ingots or to transform various different things.
+Used to activate Forbidden & Arcanus multiblocks and structures:
 
-It can for example be used to charge a [Creeper ](https://minecraft.fandom.com/wiki/Creeper)or to create an [Arcane Crystal Obelisk](../blocks/#arcane-crystal-obelisk). It it also needed to activate the [Hephaestus Forge](../blocks/#hephaestus-forge).
+* Sneak + right-click a **Smithing Table** on the Forge base to create a [Hephaestus Forge](../blocks/hephaestus-forge/README.md).
+* Right-click a **Clibano Core** on the Clibano base to form a [Clibano](../blocks/clibano.md).
+* Right-click an **Arcane Crystal Block** stacked on Arcane Polished Darkstone to form an **Arcane Crystal Obelisk**.
+* Right-click a [Creeper](https://minecraft.wiki/w/Creeper) to turn it into a **Charged Creeper**.
 
-### <img src="../../../../.gitbook/assets/Strange Root.png" alt="" data-size="line"> **Strange Root**
+### <img src="../../../../.gitbook/assets/Arcane Bone Meal.png" alt="" data-size="line"> **Arcane Bone Meal**
 
-Strange Root rarely drop from Petrified Root, can be used as alternative to [Nether Wart](https://minecraft.fandom.com/wiki/Nether\_Wart) in order to brew [Awkward Potion](https://minecraft.fandom.com/wiki/Potion#Base\_potions).
+* Right-click vanilla **Farmland** to convert it into **[Magical Farmland](../blocks/README.md#magical-farmland)** (doubles crop drops).
+* Right-click crops, saplings, mushrooms, Fungyss, or Growing Edelwood to grow them to maturity in a single use.
+
+### **Containment Capsule & Encapsulated Black Hole**
+
+Crafted from `2×` Quartz, `3×` Iron Nuggets, `1×` Utrem Jar, `2×` Iron Ingots, and `1×` Ender Pearl Fragment. Right-click a **[Black Hole](../blocks/README.md#black-hole)** to capture it as an **Encapsulated Black Hole** and redeploy it elsewhere (returning the empty Containment Capsule).
+
+### <img src="../../../../.gitbook/assets/Eternal Stella.png" alt="" data-size="line"> **Eternal Stella**
+
+Forged in a Tier 3 [Hephaestus Forge](../blocks/hephaestus-forge/README.md) ritual (`1× Diamond` main + `3× Condensed Experience` and `1× Stellarite Piece` on pedestals). Combine it with a damageable item and an **Item Modifier Smithing Template** in a [Smithing Table](https://minecraft.wiki/w/Smithing\_Table) to apply the **[Eternal](../item-modifiers.md#eternal)** modifier.
+
+### <img src="../../../../.gitbook/assets/Test Tube.png" alt="" data-size="line"> **Test Tube**
+
+Hold a Test Tube in your **offhand** while melee-attacking mobs to collect **20 Blood per 1 damage dealt** (up to **3,000 Blood** stored). Insert the filled Blood Test Tube into a Hephaestus Forge, Utrem Jar, or Cauldron. See [Essences](../essences.md#blood).
+
+### **Condensed Experience**
+
+Produced by a [Black Hole](../blocks/README.md#black-hole) for every **91 Experience** it absorbs. Can be consumed or inserted into a Hephaestus Forge, Utrem Jar, or Cauldron for **91 [Experience](../essences.md#experience)**.
+
+### <img src="../../../../.gitbook/assets/Aureal Bottle (2).png" alt="" data-size="line"> **Aureal & Ectoplasm Bottles**
+
+* **Aureal Bottle (`35` Aureal) & Splash Aureal Bottle (`30` Aureal):** Restore personal player Aureal or supply Aureal to a Forge, Utrem Jar, or Cauldron.
+* **Ectoplasm Bottle (`21` Ectoplasm):** Supplies Ectoplasm to a Forge, Clibano, Utrem Jar, or Cauldron.
 
 ### <img src="../../../../.gitbook/assets/Spawner Scrap.png" alt="" data-size="line"> **Spawner Scrap**
 
-Spawner Scrap drops when breaking a [Spawner](https://minecraft.fandom.com/wiki/Spawner), and can be combined in a [Smithing Table](https://minecraft.fandom.com/wiki/Smithing\_Table) together with an Arcane Crystal Block to obtain a [Quantum Catcher](./#quantum-catcher).
+Drops when breaking a Monster Spawner. Used in the **Tier 2 Hephaestus Forge** upgrade ritual and the **[Quantum Catcher](quantum-catchers.md)** ritual.
 
-### <img src="../../../../.gitbook/assets/Arcane Bone Meal.png" alt="" data-size="line"> Arcane Bone Meal
+### <img src="../../../../.gitbook/assets/Dragon Scale.png" alt="" data-size="line"> **Dragon Scales**
 
-Allows the plant on which it is used to fully grow with only one compared to the Bone Meal. You can also make [Magical Farm Land](../blocks/#magical-farmland) with it.
-
-### <img src="../../../../.gitbook/assets/Test Tube.png" alt="" data-size="line">Test Tube
-
-Can be crafted by combining a [Glass Bottle](https://minecraft.fandom.com/wiki/Glass\_Bottle) with a Rune. It stores blood from entities killed with a Mystical Dagger. A blood-filled Test Tube can be used to input Blood into a [Hephaestus Forge](../blocks/#hephaestus-forge).
-
-### <img src="../../../../.gitbook/assets/Aureal Bottle (2).png" alt="" data-size="line"> Aureal Bottle
-
-When drunk it will grant 35 Aureal to the player. It can also be used to input Aureal into the Hephaestus Forge.
-
-### <img src="../../../../.gitbook/assets/Sanity Meter.png" alt="" data-size="line"> Sanity Meter
-
-The Sanity Meter allows to you to see your current Aureal and Corruption values. To get an exact amount you need to right click it.&#x20;
+Found in **End City Treasure** chests (**56%** chance for `1–2` scales). Used alongside its Silver, Golden, and Aquatic variants to craft **Draco Arcanus Armor**, **Tyr Armor**, the **Tier 5 Hephaestus Forge** upgrade, and the **Arcane Dragon Egg**.
